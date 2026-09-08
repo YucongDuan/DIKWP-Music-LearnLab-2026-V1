@@ -1,5 +1,7 @@
 # DIKWP Music LearnLab 2026 V1
 
+Created by Yucong Duan (段玉聪).
+
 A standalone, offline-first music learning platform for listening, theory, practice, performance, creation, ensemble, production, AI-assisted reflection, evidence ledger and human review.
 
 ## Quick start
